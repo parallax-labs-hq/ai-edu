@@ -9,7 +9,7 @@ robot: 6-8
 |---|---|
 | **Grade band** | 6–8 (middle school) |
 | **Checkpoints** | End of grade 6, end of grade 7 and end of grade 8. The end-of-grade-8 milestone is the band exit. |
-| **Where taught** | Math 6, 7 and 8 in every school. Exploring Computer Science (ECS), a grade 8 elective, also carries every end-of-grade-8 milestone. Privacy, safety and wellbeing (G6) are taught in advisory or health time. |
+| **Where taught** | Math 6, 7 and 8 in every school. Exploring CS (ECS), a grade 8 elective, also carries every end-of-grade-8 milestone. Privacy, safety and wellbeing (G6) are taught in advisory or health time. |
 | **Assessed with** | The [grade 6–8 rubrics](../../resources/rubrics/6-8/general.md): one rubric per statement, Proficient at the end of grade 8 |
 | **Standards** | 2026 CSTA PK–12 Computer Science Standards (middle school), California Common Core State Standards for Mathematics (grades 6–8), and the profile's mapping to AI4K12, AILit and UNESCO |
 | **Leads to** | The [grade 9–12 milestones](../milestones.md) and the [general graduate profile](../graduate-profile-general.md) |

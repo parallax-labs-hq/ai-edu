@@ -1,12 +1,12 @@
 ---
-title: AP Computer Science Principles — AI Learning Targets
+title: AP CS Principles — AI Learning Targets
 subtitle: How AI works, and how to work with it. Seven targets built on the redesigned AP CSP course.
 updated: 2026-12-05
 ---
 
 | | |
 |---|---|
-| **Course** | AP Computer Science Principles (first course in the pathway) |
+| **Course** | AP CS Principles (first course in the pathway) |
 | **Typical grade** | 9 or 10 |
 | **Duration** | Full year; AI targets are taught inside the College Board units, not as a separate unit |
 | **College Board framework** | Redesigned AP CSP, effective fall 2027 (2027–28). Codes below are from the November 2026 framework preview; re-check against the final Course and Exam Description (spring 2027). |
@@ -130,6 +130,6 @@ Each target has a four-level rubric: [AP CSP rubrics](../../resources/rubrics/ct
 
 All last verified 2026-12-05. Saved copies and snapshots are in the [Source Library](../../resources/sources/README.md).
 
-- College Board. *AP Computer Science Principles redesign* (effective fall 2027). https://apcentral.collegeboard.org/courses/ap-computer-science-principles/redesign
-- College Board. *AP Computer Science Principles Course Framework, effective fall 2027* (preview). https://apcentral.collegeboard.org/media/pdf/ap-computer-science-principles-course-framework-effective-fall-2027.pdf
+- College Board. *AP CS Principles redesign* (effective fall 2027). https://apcentral.collegeboard.org/courses/ap-computer-science-principles/redesign
+- College Board. *AP CS Principles Course Framework, effective fall 2027* (preview). https://apcentral.collegeboard.org/media/pdf/ap-computer-science-principles-course-framework-effective-fall-2027.pdf
 - Framework sources as listed on the [graduate profile](graduate-profile-cte.md#sources).

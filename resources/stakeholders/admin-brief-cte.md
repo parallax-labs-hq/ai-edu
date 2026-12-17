@@ -6,7 +6,7 @@ updated: 2026-12-05
 
 ## The request
 
-Approve the AI learning targets in this guide for the combined Digital Technology pathway (AP Computer Science Principles → AP Networking → AP Cybersecurity), starting in the 2027–28 school year, and the AI tool access they need.
+Approve the AI learning targets in this guide for the combined Digital Technology pathway (AP CS Principles → AP Networking → AP Cybersecurity), starting in the 2027–28 school year, and the AI tool access they need.
 
 ## In one minute
 
@@ -78,7 +78,7 @@ This guide is open source (MIT License) and public at [ai-ed.omegabluecs.com](ht
 
 All last verified 2026-12-05.
 
-1. College Board. *AP Computer Science Principles redesign.* https://apcentral.collegeboard.org/courses/ap-computer-science-principles/redesign
+1. College Board. *AP CS Principles redesign.* https://apcentral.collegeboard.org/courses/ap-computer-science-principles/redesign
 2. College Board. *AP Networking Course Framework.* https://apcentral.collegeboard.org/media/pdf/ap-networking-course-framework.pdf
 3. College Board. *AP Cybersecurity Course and Exam Description.* https://apcentral.collegeboard.org/media/pdf/ap-cybersecurity-course-and-exam-description.pdf
 4. College Board. *AP Cybersecurity Credential.* https://apcentral.collegeboard.org/courses/ap-career-kickstart/credentials/ap-cybersecurity

@@ -12,7 +12,7 @@ updated: 2026-12-05
 
 ## The sequence
 
-| | AP Computer Science Principles | AP Networking | AP Cybersecurity |
+| | AP CS Principles | AP Networking | AP Cybersecurity |
 |---|---|---|---|
 | **Typical grade** | 9 or 10 | 10 or 11 | 11 or 12 |
 | **AI focus** | How AI works, and working with it | AI on and for the network | Securing AI, and security with AI |
@@ -40,7 +40,7 @@ P7 is mastered in AP CSP through the College Board AI Create Project. P5 starts 
 
 ## Where each target is taught
 
-### AP Computer Science Principles
+### AP CS Principles
 
 | Unit (College Board) | AI targets |
 |---|---|

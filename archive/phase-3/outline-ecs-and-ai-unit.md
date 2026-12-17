@@ -1,4 +1,4 @@
-# Outline: Exploring Computer Science (grade 8 CTE) and the AI Unit (approved, pending Phase X)
+# Outline: Exploring CS (grade 8 CTE) and the AI Unit (approved, pending Phase X)
 
 Approved by the owner on 2026-12-07, pending Phase X (character design). The structure below is settled. The AI Unit's name, the robot-pet character and how it threads through the lessons will be decided in Phase X and added when the lessons are written. ECS will be built in `k0b41t/ecs-course-repo` and the AI Unit in `curriculum/6-8/ai-unit/`, one unit at a time.
 
@@ -15,7 +15,7 @@ The course is moving to a middle school whose teacher may be new to these tools.
 
 ---
 
-# Part A · Exploring Computer Science (grade 8 CTE elective, one year)
+# Part A · Exploring CS (grade 8 CTE elective, one year)
 
 | | |
 |---|---|

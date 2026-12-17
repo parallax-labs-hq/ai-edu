@@ -8,13 +8,13 @@ updated: 2026-12-05
 
 - **Students:** by the end of the pathway, you can explain how AI works, use it on real technical tasks, check its work, keep data safe, defend against AI-enabled attacks and explain where AI is taking your career.
 - **Families:** your student learns to use AI as a careful professional would: as a helper that must be checked, never as a shortcut that does the work for them.
-- **Administrators:** eight outcomes, each assessed with a rubric, built inside the College Board requirements for AP Computer Science Principles, AP Networking and AP Cybersecurity, and mapped to the California ICT standards.
+- **Administrators:** eight outcomes, each assessed with a rubric, built inside the College Board requirements for AP CS Principles, AP Networking and AP Cybersecurity, and mapped to the California ICT standards.
 
 ## The pathway
 
 The profile describes a completer of the combined Digital Technology pathway (formerly the Information and Communication Technologies sector):
 
-**AP Computer Science Principles → AP Networking → AP Cybersecurity**
+**AP CS Principles → AP Networking → AP Cybersecurity**
 
 The statements are tied to courses, not grades. Each course introduces, develops or masters them (see the [scope and sequence](scope-and-sequence.md)). The targets build from course to course. With the teacher's approval, a student who has already shown the needed skills may skip AP Networking.
 

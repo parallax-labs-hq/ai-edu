@@ -12,7 +12,7 @@ Starting next school year, the Systems and Networking pathways combine into one 
 
 | Course | Typical grade |
 |---|---|
-| AP Computer Science Principles | 9 or 10 |
+| AP CS Principles | 9 or 10 |
 | AP Networking | 10 or 11 |
 | AP Cybersecurity | 11 or 12 |
 

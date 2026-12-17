@@ -23,7 +23,7 @@ updated: 2026-12-05
 3. Add a pathway extension (**EXT**) only where the profile needs it and the College Board framework doesn't cover it.
 4. Map every target to at least one AI4K12 Big Idea.
 
-## AP Computer Science Principles
+## AP CS Principles
 
 - **CSP-1 How AI models are built (CB).** The framework's Topic 1.3 asks students to explain how human decisions shape AI tools, including training data and generative models, and Unit 4 adds deterministic vs. probabilistic algorithms, rule-based vs. trained systems and how data shapes machine learning outputs [7]. This is the foundation for P1 and matches AI4K12 Big Ideas 2 and 3 [1] and UNESCO's AI foundations competency [5].
 - **CSP-2 Data, accuracy and bias (CB).** LO 4.7.B asks how training data decisions affect accuracy, privacy and bias, and Topic 1.2 ties collaboration to catching bias [7]. Bias is a priority across every framework consulted [1][2][4][5] and supports ICT 4.4 (recognize bias) [14].
@@ -65,8 +65,8 @@ All last verified 2026-12-05. Saved copies and permanent snapshots are in the [S
 3. CSTA (2026). *2026 CSTA PK–12 Computer Science Standards.* https://csteachers.org/pk12standards/
 4. OECD / European Union (2026). *Empowering learners for the age of AI: An AI literacy framework for primary and secondary education.* https://doi.org/10.1787/65cd27d4-en
 5. UNESCO (2024). *AI competency framework for students.* https://unesdoc.unesco.org/ark:/48223/pf0000391105
-6. College Board. *AP Computer Science Principles redesign.* https://apcentral.collegeboard.org/courses/ap-computer-science-principles/redesign
-7. College Board. *AP Computer Science Principles Course Framework, effective fall 2027* (preview). https://apcentral.collegeboard.org/media/pdf/ap-computer-science-principles-course-framework-effective-fall-2027.pdf
+6. College Board. *AP CS Principles redesign.* https://apcentral.collegeboard.org/courses/ap-computer-science-principles/redesign
+7. College Board. *AP CS Principles Course Framework, effective fall 2027* (preview). https://apcentral.collegeboard.org/media/pdf/ap-computer-science-principles-course-framework-effective-fall-2027.pdf
 8. College Board. *AP Networking Course Framework.* https://apcentral.collegeboard.org/media/pdf/ap-networking-course-framework.pdf
 9. College Board. *About AP Networking.* https://apcentral.collegeboard.org/courses/ap-networking/about
 10. College Board. *AP Cybersecurity Course and Exam Description* (effective fall 2026). https://apcentral.collegeboard.org/media/pdf/ap-cybersecurity-course-and-exam-description.pdf

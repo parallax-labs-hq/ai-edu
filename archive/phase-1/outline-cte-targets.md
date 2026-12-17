@@ -32,7 +32,7 @@ updated: 2026-12-05
 
 ## 2. Course targets
 
-### AP Computer Science Principles (redesigned course, effective fall 2027)
+### AP CS Principles (redesigned course, effective fall 2027)
 
 College Board AI requirements: Topic 1.3 Responsible AI and Human Decision Making; AI-tool content in Topics 1.2, 1.5, 2.1, 2.6; Unit 4 Topics 4.3, 4.5 to 4.7; practices 1.C (level of AI automation), 2.A to 2.C and 3.F (code with and without AI), 4.B (attribution), 5.C and 5.E (bias, probabilistic AI); required AI labs; the AI Create Project.
 

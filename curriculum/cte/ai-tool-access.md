@@ -46,7 +46,7 @@ Specific safeguards and warnings for each activity are written into the lesson p
 
 All last verified 2026-12-05. Saved copies and snapshots are in the [Source Library](../../resources/sources/README.md).
 
-1. College Board. *AP Computer Science Principles redesign.* https://apcentral.collegeboard.org/courses/ap-computer-science-principles/redesign
+1. College Board. *AP CS Principles redesign.* https://apcentral.collegeboard.org/courses/ap-computer-science-principles/redesign
 2. College Board. *AP Networking Course Framework.* https://apcentral.collegeboard.org/media/pdf/ap-networking-course-framework.pdf
 3. College Board. *AP Cybersecurity Course and Exam Description.* https://apcentral.collegeboard.org/media/pdf/ap-cybersecurity-course-and-exam-description.pdf
 4. California Department of Education (2025). *Guidance for the Safe and Effective Use of Artificial Intelligence in California Public Schools.* https://www.cde.ca.gov/ci/pl/aiincalifornia.asp

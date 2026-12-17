@@ -28,10 +28,10 @@ Completed December 5, 2026.
 
 Completed December 6, 2026. Each of the three courses was rebuilt in its own repository, with every unit updated and the AI targets woven in. This guide stays the home for what is taught, why and how it is assessed; the course repositories hold the lessons, labs and projects.
 
-- Build order: AP Computer Science Principles, then AP Networking, then AP Cybersecurity
+- Build order: AP CS Principles, then AP Networking, then AP Cybersecurity
 - Each unit has its own folder with an overview, one file per lesson, and labs, projects and handouts
 - College Board resources (AP Classroom questions, Progress Checks, AI labs) are used as published, with new lessons built around them
-- **AP Computer Science Principles:** full course approved, in the [course repository](https://github.com/k0b41t/apcsp-course-repo): [Units 1–5](/ap-csp-course/) and the [AI Create Project](/ap-csp-course/projects/ai-create-project/), about 171 days.
+- **AP CS Principles:** full course approved, in the [course repository](https://github.com/k0b41t/apcsp-course-repo): [Units 1–5](/ap-csp-course/) and the [AI Create Project](/ap-csp-course/projects/ai-create-project/), about 171 days.
 - **AP Networking:** full course approved (MikroTik and RouterOS labs), in the [course repository](https://github.com/k0b41t/apnet-course-repo): [Units 1–4](/ap-networking-course/), lab safety and setup, and the skip check for students who go straight to AP Cybersecurity, about 175 days.
 - **AP Cybersecurity:** full course approved (MikroTik and an isolated virtual lab; attack-lab safety rules), in the [course repository](https://github.com/k0b41t/apsec-course-repo): [Units 1–6](/ap-cybersecurity-course/), including Unit 6 after the exam (SEC-6 recommendation, SEC-7 career plan, capstone), about 169 days plus buffer.
 - All three courses are published on this site under **AP CSP Course**, **AP Networking Course** and **AP Cybersecurity Course**.
@@ -52,9 +52,9 @@ Completed December 6, 2026. AI literacy for every grade 9–12 student, starting
 
 Working backward through grades 6–8, 3–5 and TK–2, so that students arrive in grade 9 ready for the high school milestones. Privacy, safety and healthy chatbot use are taught in advisory or health time in these grades. Most students in TK through grade 7 are under 13, so these grades rely on unplugged activities and teacher demonstrations.
 
-- [Grade 6–8 milestones](../../curriculum/6-8/milestones.md): three checkpoints for each statement (end of grades 6, 7 and 8), carried by Math 6, 7 and 8 in every school and by the Exploring Computer Science elective in grade 8 ✅
+- [Grade 6–8 milestones](../../curriculum/6-8/milestones.md): three checkpoints for each statement (end of grades 6, 7 and 8), carried by Math 6, 7 and 8 in every school and by the Exploring CS elective in grade 8 ✅
 - [Grade 6–8 rubrics](../../resources/rubrics/6-8/general.md): one rubric per statement, Proficient at the end of grade 8 ✅
-- Exploring Computer Science (grade 8 CTE elective) outlined: a year of projects (portfolio website, PC builds, cybersecurity and CyberPatriot, Python, an AI unit, robotics for the CSTEM Challenge), written for teachers new to these tools
+- Exploring CS (grade 8 CTE elective) outlined: a year of projects (portfolio website, PC builds, cybersecurity and CyberPatriot, Python, an AI unit, robotics for the CSTEM Challenge), written for teachers new to these tools
 - A three-week AI unit outlined for ECS and for middle school wheel electives (grades 6–8)
 - A new 12-week wheel course for grade 7: an AI-related, hands-on rotation that prepares students for ECS, starting with a brainstorm
 - Paused for the robot and document-style side phases, now resuming with: the AI unit (Teach an AI), the ECS course in its own repository, AI lessons for Math 6, 7 and 8, then grades 3–5 and TK–2

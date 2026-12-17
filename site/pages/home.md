@@ -20,7 +20,7 @@ The guide is planned **backward from grade 12**. We start by describing an AI-li
 
 It is built in phases:
 
-1. **Phase 1 — CTE pathway.** AI learning targets for a Digital Technology career pathway: AP Computer Science Principles, AP Networking and AP Cybersecurity.
+1. **Phase 1 — CTE pathway.** AI learning targets for a Digital Technology career pathway: AP CS Principles, AP Networking and AP Cybersecurity.
 2. **Phase 2 — High school.** AI literacy for every 9–12 student, starting with math.
 3. **Phase 3 — Grades 8 down to TK.** Each band leads into the one above it.
 
